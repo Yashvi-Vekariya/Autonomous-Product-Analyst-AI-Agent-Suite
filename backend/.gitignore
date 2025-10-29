@@ -1,0 +1,9 @@
+# Backend specific
+instance/
+*.cfg
+*.config
+chroma_db/
+memory.db
+*.log
+uploads/
+downloads/

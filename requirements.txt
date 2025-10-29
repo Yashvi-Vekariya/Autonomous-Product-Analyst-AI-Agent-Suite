@@ -1,0 +1,16 @@
+fastapi==0.104.1
+uvicorn==0.24.0
+langchain==0.0.334
+langchain-community==0.0.5
+langchain-groq==0.1.1
+chromadb==0.4.15
+pydantic==2.5.0
+python-multipart==0.0.6
+beautifulsoup4==4.12.2
+requests==2.31.0
+pypdf2==3.0.1
+arxiv==1.4.2
+python-dotenv==1.0.0
+streamlit==1.28.0
+pymongo==4.5.0
+sqlalchemy==2.0.23

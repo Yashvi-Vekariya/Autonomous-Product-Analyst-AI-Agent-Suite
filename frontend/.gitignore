@@ -1,0 +1,5 @@
+# Frontend specific
+.streamlit/
+*.log
+__pycache__/
+*.pyc
